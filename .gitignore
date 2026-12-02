@@ -3,3 +3,4 @@ build/
 vcpkg_installed/
 api/.venv/
 __pycache__/
+broker/
